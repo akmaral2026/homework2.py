@@ -17,6 +17,8 @@ async def start(message: Message):
     )
 
 
+
+
 @router.message(F.text == 'Python')
 async def python_info(message: Message):
     await message.answer("Python - простой язык для ботов,, сайтов и анализа данных.")
