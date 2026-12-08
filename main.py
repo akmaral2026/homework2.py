@@ -1,15 +1,15 @@
 import asyncio
 import logging
 from aiogram import Bot, Dispatcher
+from aiogram.fsm.storage.memory import MemoryStorage
+
 
 from src.handlers import router
-
-
-BOT_TOKEN = "9186729920:AAHNMd1hcg8McG6xztjF6T3DmkCcSivTdOQ"
+from config import BOT_TOKEN
 
 
 bot = Bot(token=BOT_TOKEN)
-dp = Dispatcher()
+dp = Dispatcher(storage=MemoryStorage())
 
 
 async def main():
